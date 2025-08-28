@@ -11,23 +11,39 @@
 <body class="bg-gradient-to-br from-gray-50 via-white to-gray-100 text-gray-800 font-inter">
 
     <!-- Navbar -->
-    <nav class="fixed w-full bg-white/80 backdrop-blur-xl border-b border-gray-200 shadow-sm z-50">
+    <header class="fixed w-full bg-white/80 backdrop-blur-xl border-b border-gray-200 shadow-sm z-50">
         <div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
             <h1
                 class="text-2xl md:text-3xl font-extrabold bg-gradient-to-r from-pink-500 to-indigo-600 bg-clip-text text-transparent">
                 Farhan</h1>
-            <ul class="hidden md:flex gap-8 text-gray-600 font-medium">
-                <li><a href="#about" class="hover:text-indigo-600 transition">About</a></li>
-                <li><a href="#education" class="hover:text-indigo-600 transition">Education</a></li>
-                <li><a href="#working" class="hover:text-indigo-600 transition">Work</a></li>
-                <li><a href="#organization" class="hover:text-indigo-600 transition">Organization</a></li>
-                <li><a href="#skills" class="hover:text-indigo-600 transition">Skills</a></li>
-                <li><a href="#Mc" class="hover:text-indigo-600 transition">MC Experience</a></li>
-                <li><a href="#contact" class="hover:text-indigo-600 transition">Contact</a></li>
-            </ul>
-            <button class="md:hidden px-3 py-2 border rounded-lg">☰</button>
+            <nav class="hidden md:flex items-center gap-8 font-medium">
+                <a href="#about" class="hover:text-indigo-600 transition">About</a>
+                <a href="#education" class="hover:text-indigo-600 transition">Education</a>
+                <a href="#working" class="hover:text-indigo-600 transition">Work</a>
+                <a href="#organization" class="hover:text-indigo-600 transition">Organization</a>
+                <a href="#skills" class="hover:text-indigo-600 transition">Skills</a>
+                <a href="#Mc" class="hover:text-indigo-600 transition">MC Experience</a>
+                <a href="#contact" class="hover:text-indigo-600 transition">Contact</a>
+            </nav>
+            <button id="navToggle" class="md:hidden p-2 rounded-lg hover:bg-slate-100" aria-label="Toggle Menu">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                    stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
         </div>
-    </nav>
+        <div id="mobileMenu" class="md:hidden hidden border-t border-slate-200 bg-white">
+            <div class="max-w-7xl mx-auto px-4 py-3 grid gap-2 font-medium">
+                <a href="#about" class="py-2">About</a>
+                <a href="#education" class="py-2">Education</a>
+                <a href="#working" class="py-2">Work</a>
+                <a href="#organization" class="py-2">Organization</a>
+                <a href="#skills" class="py-2">Skills</a>
+                <a href="#Mc" class="py-2">MC Experience</a>
+                <a href="#contact" class="py-2">Contact</a>
+            </div>
+        </div>
+    </header>
 
     <!-- Hero -->
     <section class="min-h-screen flex flex-col justify-center items-center text-center px-6 relative">
@@ -53,35 +69,38 @@
         </div>
     </section>
 
-<!-- About -->
-<section id="about" class="max-w-6xl mx-auto py-20 px-6">
-  <h2 class="text-4xl font-bold text-center mb-12 bg-gradient-to-r from-indigo-400 to-purple-500 bg-clip-text text-transparent">
-    About Me
-  </h2>
-  <div class="md:flex items-center gap-10 bg-white/5 p-8 rounded-2xl shadow-xl border border-white/10">
-    
-    <!-- Profile Image -->
-    <img src="assets/images/about/me.jpg" alt="Profile"
-      class="w-64 rounded-2xl shadow-lg mx-auto md:mx-0 hover:scale-105 transition border border-pink-200">
-    
-    <!-- Bio & Links -->
-    <div class="mt-6 md:mt-0">
-      <p class="text-lg text-gray-700 leading-relaxed">
-        Aspiring professional with a strong commitment to leveraging skills in
-        creating innovative and creative solutions. Dedicated to continuous
-        learning and growth, and highly motivated to contribute within
-        collaborative team environments.
-      </p>
-      
-      <!-- Social Links -->
-      <div class="mt-6 flex items-center gap-6 text-gray-700">
-        <a href="https://www.linkedin.com/in/farhan-hanif-azhar-214804324/" target="_blank" class="hover:text-blue-600 transition">LinkedIn</a>
-        <span class="opacity-50">•</span>
-        <a href="https://www.instagram.com/farhanif01/" target="_blank" class="hover:text-blue-600 transition">Instagram</a>
-      </div>
-    </div>
-  </div>
-</section>
+    <!-- About -->
+    <section id="about" class="max-w-6xl mx-auto py-20 px-6">
+        <h2
+            class="text-4xl font-bold text-center mb-12 bg-gradient-to-r from-indigo-400 to-purple-500 bg-clip-text text-transparent">
+            About Me
+        </h2>
+        <div class="md:flex items-center gap-10 bg-white/5 p-8 rounded-2xl shadow-xl border border-white/10">
+
+            <!-- Profile Image -->
+            <img src="assets/images/about/me.jpg" alt="Profile"
+                class="w-64 rounded-2xl shadow-lg mx-auto md:mx-0 hover:scale-105 transition border border-pink-200">
+
+            <!-- Bio & Links -->
+            <div class="mt-6 md:mt-0">
+                <p class="text-lg text-gray-700 leading-relaxed">
+                    Aspiring professional with a strong commitment to leveraging skills in
+                    creating innovative and creative solutions. Dedicated to continuous
+                    learning and growth, and highly motivated to contribute within
+                    collaborative team environments.
+                </p>
+
+                <!-- Social Links -->
+                <div class="mt-6 flex items-center gap-6 text-gray-700">
+                    <a href="https://www.linkedin.com/in/farhan-hanif-azhar-214804324/" target="_blank"
+                        class="hover:text-blue-600 transition">LinkedIn</a>
+                    <span class="opacity-50">•</span>
+                    <a href="https://www.instagram.com/farhanif01/" target="_blank"
+                        class="hover:text-blue-600 transition">Instagram</a>
+                </div>
+            </div>
+        </div>
+    </section>
 
 
     <!-- Education -->
@@ -134,37 +153,39 @@
                         </li>
                         <li>Learn about administration, service, and team coordination systems.
                         </li>
-                        <li>Serve as a company representative at school fairs, providing direct consultation and assisting with the registration process for new students at Kukche Languages.
+                        <li>Serve as a company representative at school fairs, providing direct consultation and
+                            assisting with the registration process for new students at Kukche Languages.
                         </li>
                     </ul>
                 </div>
                 <div
-                class="bg-gradient-to-br from-white to-indigo-50 rounded-2xl p-6 shadow-lg hover:shadow-2xl transition">
-                <p class="text-sm text-gray-500">Januari 2024</p>
-                <h3 class="text-xl font-semibold text-gray-800">Staff Akreditasi</h3>
-                <p class="text-gray-600">Prodi Ekonomi - Universitas Pertamina</p>
-                <ul class="mt-4 text-sm text-gray-700 list-disc list-inside space-y-1">
-                    <li>Compile and archive accreditation documents according to established standards.
-                    </li>
-                    <li>Document study program activities through photography as part of accreditation requirements.
-                    </li>
-                </ul>
-            </div>
-            <div
-                class="bg-gradient-to-br from-white to-indigo-50 rounded-2xl p-6 shadow-lg hover:shadow-2xl transition">
-                <p class="text-sm text-gray-500">July 2023 – Aug 2023</p>
-                <h3 class="text-xl font-semibold text-gray-800">Staff Fraksi Partai Hanura (Magang)</h3>
-                <p class="text-gray-600">DPRD Provinsi Sumatera Utara</p>
-                <ul class="mt-4 text-sm text-gray-700 list-disc list-inside space-y-1">
-                    <li>Prepare administrative files required by council members, including correspondence and reports.
-                    </li>
-                    <li>Create meeting schedules and serve as note-takers at plenary meetings.
-                    </li>
-                </ul>
+                    class="bg-gradient-to-br from-white to-indigo-50 rounded-2xl p-6 shadow-lg hover:shadow-2xl transition">
+                    <p class="text-sm text-gray-500">Januari 2024</p>
+                    <h3 class="text-xl font-semibold text-gray-800">Staff Akreditasi</h3>
+                    <p class="text-gray-600">Prodi Ekonomi - Universitas Pertamina</p>
+                    <ul class="mt-4 text-sm text-gray-700 list-disc list-inside space-y-1">
+                        <li>Compile and archive accreditation documents according to established standards.
+                        </li>
+                        <li>Document study program activities through photography as part of accreditation requirements.
+                        </li>
+                    </ul>
+                </div>
+                <div
+                    class="bg-gradient-to-br from-white to-indigo-50 rounded-2xl p-6 shadow-lg hover:shadow-2xl transition">
+                    <p class="text-sm text-gray-500">July 2023 – Aug 2023</p>
+                    <h3 class="text-xl font-semibold text-gray-800">Staff Fraksi Partai Hanura (Magang)</h3>
+                    <p class="text-gray-600">DPRD Provinsi Sumatera Utara</p>
+                    <ul class="mt-4 text-sm text-gray-700 list-disc list-inside space-y-1">
+                        <li>Prepare administrative files required by council members, including correspondence and
+                            reports.
+                        </li>
+                        <li>Create meeting schedules and serve as note-takers at plenary meetings.
+                        </li>
+                    </ul>
+                </div>
             </div>
         </div>
-    </div>
-</section>
+    </section>
 
     <!-- organization -->
     <section id="organization" class="py-20 bg-gradient-to-r from-indigo-50 to-purple-50">
@@ -191,7 +212,8 @@
                     <h3 class="text-xl font-semibold text-gray-800">Chair of Implementation Event</h3>
                     <p class="text-gray-600">BEM Congress — Universitas Pertamina</p>
                     <ul class="mt-4 text-sm text-gray-700 list-disc list-inside space-y-1">
-                        <li>Organizing a Student Executive Board (BEM) Congress, which resulted in an agreement on the Articles of Association (AD) for the first BEM election at Pertamina University.
+                        <li>Organizing a Student Executive Board (BEM) Congress, which resulted in an agreement on the
+                            Articles of Association (AD) for the first BEM election at Pertamina University.
                         </li>
                         <li>Drafting the Articles of Association (AD) for the Pertamina University BEM administration.
                         </li>
@@ -208,7 +230,8 @@
                         </li>
                         <li>Holding a meeting for one economics study program and alumni of the economics study program.
                         </li>
-                        <li>Holding a meeting program between associations with Bangka Belitung University and several study programs at Pertamina University.
+                        <li>Holding a meeting program between associations with Bangka Belitung University and several
+                            study programs at Pertamina University.
                         </li>
                     </ul>
                 </div>
@@ -227,207 +250,213 @@
         </div>
     </section>
 
-<!-- Skills -->
-<section id="skills" class="py-20 bg-gradient-to-r from-pink-50 to-indigo-50">
-    <h2
-        class="text-4xl font-bold text-center mb-12 bg-gradient-to-r from-pink-500 to-indigo-600 bg-clip-text text-transparent">
-        Skills
-    </h2>
-    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12">
-        <!-- Soft Skills -->
-        <div>
-            <h3 class="text-2xl font-semibold mb-6 text-center text-indigo-600">Soft Skills</h3>
-            <div class="space-y-6">
-                <div class="bg-white p-6 rounded-xl shadow-lg hover:scale-105 transition">
-                    <p class="font-semibold mb-3">Public Speaking</p>
-                    <div class="w-full bg-gray-200 h-3 rounded-full">
-                        <div class="bg-gradient-to-r from-pink-500 to-indigo-600 h-3 rounded-full w-[85%]"></div>
+    <!-- Skills -->
+    <section id="skills" class="py-20 bg-gradient-to-r from-pink-50 to-indigo-50">
+        <h2
+            class="text-4xl font-bold text-center mb-12 bg-gradient-to-r from-pink-500 to-indigo-600 bg-clip-text text-transparent">
+            Skills
+        </h2>
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12">
+            <!-- Soft Skills -->
+            <div>
+                <h3 class="text-2xl font-semibold mb-6 text-center text-indigo-600">Soft Skills</h3>
+                <div class="space-y-6">
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:scale-105 transition">
+                        <p class="font-semibold mb-3">Public Speaking</p>
+                        <div class="w-full bg-gray-200 h-3 rounded-full">
+                            <div class="bg-gradient-to-r from-pink-500 to-indigo-600 h-3 rounded-full w-[85%]"></div>
+                        </div>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:scale-105 transition">
+                        <p class="font-semibold mb-3">Negotiating</p>
+                        <div class="w-full bg-gray-200 h-3 rounded-full">
+                            <div class="bg-gradient-to-r from-pink-500 to-indigo-600 h-3 rounded-full w-[80%]"></div>
+                        </div>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:scale-105 transition">
+                        <p class="font-semibold mb-3">Pitching</p>
+                        <div class="w-full bg-gray-200 h-3 rounded-full">
+                            <div class="bg-gradient-to-r from-pink-500 to-indigo-600 h-3 rounded-full w-[80%]"></div>
+                        </div>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:scale-105 transition">
+                        <p class="font-semibold mb-3">Teamwork</p>
+                        <div class="w-full bg-gray-200 h-3 rounded-full">
+                            <div class="bg-gradient-to-r from-pink-500 to-indigo-600 h-3 rounded-full w-[85%]"></div>
+                        </div>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:scale-105 transition">
+                        <p class="font-semibold mb-3">Leadership</p>
+                        <div class="w-full bg-gray-200 h-3 rounded-full">
+                            <div class="bg-gradient-to-r from-pink-500 to-indigo-600 h-3 rounded-full w-[80%]"></div>
+                        </div>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:scale-105 transition">
+                        <p class="font-semibold mb-3">Project Management</p>
+                        <div class="w-full bg-gray-200 h-3 rounded-full">
+                            <div class="bg-gradient-to-r from-pink-500 to-indigo-600 h-3 rounded-full w-[80%]"></div>
+                        </div>
                     </div>
                 </div>
-                <div class="bg-white p-6 rounded-xl shadow-lg hover:scale-105 transition">
-                    <p class="font-semibold mb-3">Negotiating</p>
-                    <div class="w-full bg-gray-200 h-3 rounded-full">
-                        <div class="bg-gradient-to-r from-pink-500 to-indigo-600 h-3 rounded-full w-[80%]"></div>
+            </div>
+
+            <!-- Hard Skills -->
+            <div>
+                <h3 class="text-2xl font-semibold mb-6 text-center text-indigo-600">Hard Skills</h3>
+                <div class="space-y-6">
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:scale-105 transition">
+                        <p class="font-semibold mb-3">Digital Marketing</p>
+                        <div class="w-full bg-gray-200 h-3 rounded-full">
+                            <div class="bg-gradient-to-r from-pink-500 to-indigo-600 h-3 rounded-full w-[80%]"></div>
+                        </div>
                     </div>
-                </div>
-                <div class="bg-white p-6 rounded-xl shadow-lg hover:scale-105 transition">
-                    <p class="font-semibold mb-3">Pitching</p>
-                    <div class="w-full bg-gray-200 h-3 rounded-full">
-                        <div class="bg-gradient-to-r from-pink-500 to-indigo-600 h-3 rounded-full w-[80%]"></div>
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:scale-105 transition">
+                        <p class="font-semibold mb-3">Microsoft Word</p>
+                        <div class="w-full bg-gray-200 h-3 rounded-full">
+                            <div class="bg-gradient-to-r from-pink-500 to-indigo-600 h-3 rounded-full w-[80%]"></div>
+                        </div>
                     </div>
-                </div>
-                <div class="bg-white p-6 rounded-xl shadow-lg hover:scale-105 transition">
-                    <p class="font-semibold mb-3">Teamwork</p>
-                    <div class="w-full bg-gray-200 h-3 rounded-full">
-                        <div class="bg-gradient-to-r from-pink-500 to-indigo-600 h-3 rounded-full w-[85%]"></div>
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:scale-105 transition">
+                        <p class="font-semibold mb-3">Microsoft Excel</p>
+                        <div class="w-full bg-gray-200 h-3 rounded-full">
+                            <div class="bg-gradient-to-r from-pink-500 to-indigo-600 h-3 rounded-full w-[80%]"></div>
+                        </div>
                     </div>
-                </div>
-                <div class="bg-white p-6 rounded-xl shadow-lg hover:scale-105 transition">
-                    <p class="font-semibold mb-3">Leadership</p>
-                    <div class="w-full bg-gray-200 h-3 rounded-full">
-                        <div class="bg-gradient-to-r from-pink-500 to-indigo-600 h-3 rounded-full w-[80%]"></div>
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:scale-105 transition">
+                        <p class="font-semibold mb-3">Microsoft Power Point</p>
+                        <div class="w-full bg-gray-200 h-3 rounded-full">
+                            <div class="bg-gradient-to-r from-pink-500 to-indigo-600 h-3 rounded-full w-[80%]"></div>
+                        </div>
                     </div>
-                </div>
-                <div class="bg-white p-6 rounded-xl shadow-lg hover:scale-105 transition">
-                    <p class="font-semibold mb-3">Project Management</p>
-                    <div class="w-full bg-gray-200 h-3 rounded-full">
-                        <div class="bg-gradient-to-r from-pink-500 to-indigo-600 h-3 rounded-full w-[80%]"></div>
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:scale-105 transition">
+                        <p class="font-semibold mb-3">International Trade</p>
+                        <div class="w-full bg-gray-200 h-3 rounded-full">
+                            <div class="bg-gradient-to-r from-pink-500 to-indigo-600 h-3 rounded-full w-[80%]"></div>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
+    </section>
 
-        <!-- Hard Skills -->
-        <div>
-            <h3 class="text-2xl font-semibold mb-6 text-center text-indigo-600">Hard Skills</h3>
-            <div class="space-y-6">
-                <div class="bg-white p-6 rounded-xl shadow-lg hover:scale-105 transition">
-                    <p class="font-semibold mb-3">Digital Marketing</p>
-                    <div class="w-full bg-gray-200 h-3 rounded-full">
-                        <div class="bg-gradient-to-r from-pink-500 to-indigo-600 h-3 rounded-full w-[80%]"></div>
+
+    <!-- Public Speaking & MC Experience -->
+    <section id="Mc" class="max-w-4xl mx-auto py-20 px-6">
+        <h2
+            class="text-4xl font-bold text-center mb-12 bg-gradient-to-r from-pink-500 to-indigo-600 bg-clip-text text-transparent">
+            Public Speaking & Master of Ceremony
+        </h2>
+
+        <div class="space-y-6">
+            <div class="bg-white p-6 rounded-xl shadow-md border border-gray-200">
+                <h3 class="font-semibold text-lg text-indigo-600">Master of Ceremony (Freelance)</h3>
+                <ul class="list-disc list-inside mt-3 text-gray-700 space-y-2">
+                    <li>
+                        <span class="font-medium">MarketTalks: Strategi Konten yang Closing-in untuk UMKM</span> –
+                        Creativerse
+                        <span class="block text-sm text-gray-500">Agustus 2025</span>
+                    </li>
+                    <li>
+                        <span class="font-medium">Empowering Careers: Igniting Passion and Potential with Bangkit
+                            Academy 2024</span> – Bangkit Academy
+                        <span class="block text-sm text-gray-500">Mei 2024</span>
+                    </li>
+                    <li>
+                        <span class="font-medium">How to Write An Abstract for Research (Workshop)</span> – Universitas
+                        Pertamina
+                        <span class="block text-sm text-gray-500">Oktober 2022</span>
+                    </li>
+                    <li>
+                        <span class="font-medium">Temu Alumni Ekonomi</span> – Universitas Pertamina
+                        <span class="block text-sm text-gray-500">Juli 2022</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="bg-gradient-to-r from-pink-100 via-white to-indigo-100 py-20 px-6">
+        <h2
+            class="text-4xl font-bold text-center mb-12 bg-gradient-to-r from-pink-500 to-indigo-600 bg-clip-text text-transparent">
+            Get In Touch
+        </h2>
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-start">
+
+            <!-- Contact Info -->
+            <div>
+                <p class="text-gray-700 mb-6">
+                    Get in Touch!
+                </p>
+
+                <div class="space-y-4">
+                    <!-- Email -->
+                    <div class="flex items-center gap-3">
+                        <div class="p-2 rounded-lg bg-pink-100 text-pink-600">
+                            <!-- Email Icon -->
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20"
+                                fill="currentColor">
+                                <path d="M2 5a2 2 0 012-2h12a2 2 0 012 2v.217l-8 4.8-8-4.8V5z" />
+                                <path
+                                    d="M18 8.383l-7.445 4.47a1 1 0 01-1.11 0L2 8.383V15a2 2 0 002 2h12a2 2 0 002-2V8.383z" />
+                            </svg>
+                        </div>
+                        <a href="mailto:farhanif0108@gmail.com" class="font-semibold text-gray-800 hover:underline">
+                            farhanif0108@gmail.com
+                        </a>
                     </div>
-                </div>
-                <div class="bg-white p-6 rounded-xl shadow-lg hover:scale-105 transition">
-                    <p class="font-semibold mb-3">Microsoft Word</p>
-                    <div class="w-full bg-gray-200 h-3 rounded-full">
-                        <div class="bg-gradient-to-r from-pink-500 to-indigo-600 h-3 rounded-full w-[80%]"></div>
+
+                    <!-- WhatsApp -->
+                    <div class="flex items-center gap-3">
+                        <div class="p-2 rounded-lg bg-green-100 text-green-600">
+                            <!-- WhatsApp Icon -->
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24"
+                                fill="currentColor">
+                                <path
+                                    d="M12 .5C5.648.5.5 5.648.5 12c0 2.109.55 4.16 1.594 5.969L.5 23.5l5.672-1.547A11.443 11.443 0 0012 23.5c6.352 0 11.5-5.148 11.5-11.5S18.352.5 12 .5zm0 20.75c-1.863 0-3.668-.504-5.25-1.457l-.375-.222-3.375.922.906-3.281-.242-.387A9.454 9.454 0 012.5 12c0-5.238 4.262-9.5 9.5-9.5s9.5 4.262 9.5 9.5-4.262 9.25-9.5 9.25zm5.227-6.977c-.293-.148-1.727-.852-1.996-.949-.266-.098-.461-.148-.656.148-.195.293-.75.945-.922 1.137-.168.195-.34.219-.633.07-.293-.148-1.238-.457-2.363-1.457-.871-.777-1.457-1.73-1.625-2.023-.168-.293-.018-.449.129-.596.133-.133.293-.34.438-.512.148-.168.195-.293.293-.488.098-.195.049-.367-.025-.516-.07-.148-.656-1.59-.9-2.18-.242-.582-.484-.5-.656-.508h-.559c-.195 0-.516.074-.789.367-.27.293-1.039 1.016-1.039 2.48s1.066 2.879 1.215 3.078c.148.195 2.098 3.207 5.086 4.492.711.309 1.266.492 1.699.629.715.227 1.367.195 1.883.121.574-.086 1.727-.707 1.973-1.387.242-.68.242-1.262.168-1.387-.07-.125-.27-.195-.562-.34z" />
+                            </svg>
+                        </div>
+                        <a href="https://wa.me/6282160760849" target="_blank"
+                            class="font-semibold text-gray-800 hover:underline">
+                            WhatsApp: +62 821-6076-0849
+                        </a>
                     </div>
-                </div>
-                <div class="bg-white p-6 rounded-xl shadow-lg hover:scale-105 transition">
-                    <p class="font-semibold mb-3">Microsoft Excel</p>
-                    <div class="w-full bg-gray-200 h-3 rounded-full">
-                        <div class="bg-gradient-to-r from-pink-500 to-indigo-600 h-3 rounded-full w-[80%]"></div>
-                    </div>
-                </div>
-                <div class="bg-white p-6 rounded-xl shadow-lg hover:scale-105 transition">
-                    <p class="font-semibold mb-3">Microsoft Power Point</p>
-                    <div class="w-full bg-gray-200 h-3 rounded-full">
-                        <div class="bg-gradient-to-r from-pink-500 to-indigo-600 h-3 rounded-full w-[80%]"></div>
-                    </div>
-                </div>
-                <div class="bg-white p-6 rounded-xl shadow-lg hover:scale-105 transition">
-                    <p class="font-semibold mb-3">International Trade</p>
-                    <div class="w-full bg-gray-200 h-3 rounded-full">
-                        <div class="bg-gradient-to-r from-pink-500 to-indigo-600 h-3 rounded-full w-[80%]"></div>
+
+                    <!-- Instagram -->
+                    <div class="flex items-center gap-3">
+                        <div class="p-2 rounded-lg bg-pink-100 text-pink-500">
+                            <!-- Instagram Icon -->
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24"
+                                fill="currentColor">
+                                <path
+                                    d="M12 2.2c3.2 0 3.584.012 4.85.07 1.17.056 1.97.24 2.433.41a4.92 4.92 0 011.78 1.15 4.92 4.92 0 011.15 1.78c.17.463.353 1.263.41 2.433.058 1.266.07 1.65.07 4.85s-.012 3.584-.07 4.85c-.056 1.17-.24 1.97-.41 2.433a4.92 4.92 0 01-1.15 1.78 4.92 4.92 0 01-1.78 1.15c-.463.17-1.263.353-2.433.41-1.266.058-1.65.07-4.85.07s-3.584-.012-4.85-.07c-1.17-.056-1.97-.24-2.433-.41a4.92 4.92 0 01-1.78-1.15 4.92 4.92 0 01-1.15-1.78c-.17-.463-.353-1.263-.41-2.433C2.212 15.584 2.2 15.2 2.2 12s.012-3.584.07-4.85c.056-1.17.24-1.97.41-2.433a4.92 4.92 0 011.15-1.78 4.92 4.92 0 011.78-1.15c.463-.17 1.263-.353 2.433-.41C8.416 2.212 8.8 2.2 12 2.2zm0-2.2C8.736 0 8.332.013 7.052.072 5.777.13 4.712.31 3.832.634a6.92 6.92 0 00-2.5 1.634 6.92 6.92 0 00-1.634 2.5c-.324.88-.504 1.945-.562 3.22C-.013 8.332 0 8.736 0 12c0 3.264.013 3.668.072 4.948.058 1.275.238 2.34.562 3.22a6.92 6.92 0 001.634 2.5 6.92 6.92 0 002.5 1.634c.88.324 1.945.504 3.22.562C8.332 23.987 8.736 24 12 24s3.668-.013 4.948-.072c1.275-.058 2.34-.238 3.22-.562a6.92 6.92 0 002.5-1.634 6.92 6.92 0 001.634-2.5c.324-.88.504-1.945.562-3.22C23.987 15.668 24 15.264 24 12s-.013-3.668-.072-4.948c-.058-1.275-.238-2.34-.562-3.22a6.92 6.92 0 00-1.634-2.5 6.92 6.92 0 00-2.5-1.634c-.88-.324-1.945-.504-3.22-.562C15.668.013 15.264 0 12 0z" />
+                                <path
+                                    d="M12 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zm0 10.162a3.999 3.999 0 110-7.998 3.999 3.999 0 010 7.998zM18.406 4.594a1.44 1.44 0 11-2.88 0 1.44 1.44 0 012.88 0z" />
+                            </svg>
+                        </div>
+                        <a href="https://www.instagram.com/farhanif01" target="_blank"
+                            class="font-semibold text-gray-800 hover:underline">
+                            Instagram
+                        </a>
                     </div>
                 </div>
             </div>
+
+            <!-- Contact Form -->
+            <form class="bg-white rounded-3xl shadow-xl p-8 space-y-5">
+                <input type="text" placeholder="Your Name"
+                    class="w-full border border-gray-300 p-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-pink-400">
+                <input type="email" placeholder="Your Email"
+                    class="w-full border border-gray-300 p-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-400">
+                <textarea rows="5" placeholder="Your Message"
+                    class="w-full border border-gray-300 p-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-pink-400"></textarea>
+                <button
+                    class="w-full bg-gradient-to-r from-pink-500 to-indigo-600 text-white px-6 py-3 rounded-lg font-semibold shadow-lg hover:scale-105 transition transform duration-300">
+                    🚀 Send Message
+                </button>
+            </form>
         </div>
-    </div>
-</section>
-
-
-<!-- Public Speaking & MC Experience -->
-<section id="Mc" class="max-w-4xl mx-auto py-20 px-6">
-    <h2
-        class="text-4xl font-bold text-center mb-12 bg-gradient-to-r from-pink-500 to-indigo-600 bg-clip-text text-transparent">
-        Public Speaking & Master of Ceremony
-    </h2>
-
-    <div class="space-y-6">
-        <div class="bg-white p-6 rounded-xl shadow-md border border-gray-200">
-            <h3 class="font-semibold text-lg text-indigo-600">Master of Ceremony (Freelance)</h3>
-            <ul class="list-disc list-inside mt-3 text-gray-700 space-y-2">
-                <li>
-                    <span class="font-medium">MarketTalks: Strategi Konten yang Closing-in untuk UMKM</span> – Creativerse
-                    <span class="block text-sm text-gray-500">Agustus 2025</span>
-                </li>
-                <li>
-                    <span class="font-medium">Empowering Careers: Igniting Passion and Potential with Bangkit Academy 2024</span> – Bangkit Academy
-                    <span class="block text-sm text-gray-500">Mei 2024</span>
-                </li>
-                <li>
-                    <span class="font-medium">How to Write An Abstract for Research (Workshop)</span> – Universitas Pertamina
-                    <span class="block text-sm text-gray-500">Oktober 2022</span>
-                </li>
-                <li>
-                    <span class="font-medium">Temu Alumni Ekonomi</span> – Universitas Pertamina
-                    <span class="block text-sm text-gray-500">Juli 2022</span>
-                </li>
-            </ul>
-        </div>
-    </div>
-</section>
-
-<!-- Contact -->
-<section id="contact" class="bg-gradient-to-r from-pink-100 via-white to-indigo-100 py-20 px-6">
-    <h2
-        class="text-4xl font-bold text-center mb-12 bg-gradient-to-r from-pink-500 to-indigo-600 bg-clip-text text-transparent">
-        Get In Touch
-    </h2>
-    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-start">
-        
-        <!-- Contact Info -->
-        <div>
-            <p class="text-gray-700 mb-6">
-                Get in Touch!
-            </p>
-
-            <div class="space-y-4">
-                <!-- Email -->
-                <div class="flex items-center gap-3">
-                    <div class="p-2 rounded-lg bg-pink-100 text-pink-600">
-                        <!-- Email Icon -->
-                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
-                            <path d="M2 5a2 2 0 012-2h12a2 2 0 012 2v.217l-8 4.8-8-4.8V5z" />
-                            <path d="M18 8.383l-7.445 4.47a1 1 0 01-1.11 0L2 8.383V15a2 2 0 002 2h12a2 2 0 002-2V8.383z" />
-                        </svg>
-                    </div>
-                    <a href="mailto:farhanif0108@gmail.com"
-                        class="font-semibold text-gray-800 hover:underline">
-                        farhanif0108@gmail.com
-                    </a>
-                </div>
-
-                <!-- WhatsApp -->
-                <div class="flex items-center gap-3">
-                    <div class="p-2 rounded-lg bg-green-100 text-green-600">
-                        <!-- WhatsApp Icon -->
-                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor">
-                            <path
-                                d="M12 .5C5.648.5.5 5.648.5 12c0 2.109.55 4.16 1.594 5.969L.5 23.5l5.672-1.547A11.443 11.443 0 0012 23.5c6.352 0 11.5-5.148 11.5-11.5S18.352.5 12 .5zm0 20.75c-1.863 0-3.668-.504-5.25-1.457l-.375-.222-3.375.922.906-3.281-.242-.387A9.454 9.454 0 012.5 12c0-5.238 4.262-9.5 9.5-9.5s9.5 4.262 9.5 9.5-4.262 9.25-9.5 9.25zm5.227-6.977c-.293-.148-1.727-.852-1.996-.949-.266-.098-.461-.148-.656.148-.195.293-.75.945-.922 1.137-.168.195-.34.219-.633.07-.293-.148-1.238-.457-2.363-1.457-.871-.777-1.457-1.73-1.625-2.023-.168-.293-.018-.449.129-.596.133-.133.293-.34.438-.512.148-.168.195-.293.293-.488.098-.195.049-.367-.025-.516-.07-.148-.656-1.59-.9-2.18-.242-.582-.484-.5-.656-.508h-.559c-.195 0-.516.074-.789.367-.27.293-1.039 1.016-1.039 2.48s1.066 2.879 1.215 3.078c.148.195 2.098 3.207 5.086 4.492.711.309 1.266.492 1.699.629.715.227 1.367.195 1.883.121.574-.086 1.727-.707 1.973-1.387.242-.68.242-1.262.168-1.387-.07-.125-.27-.195-.562-.34z" />
-                        </svg>
-                    </div>
-                    <a href="https://wa.me/6282160760849" target="_blank"
-                        class="font-semibold text-gray-800 hover:underline">
-                        WhatsApp: +62 821-6076-0849
-                    </a>
-                </div>
-
-                <!-- Instagram -->
-                <div class="flex items-center gap-3">
-                    <div class="p-2 rounded-lg bg-pink-100 text-pink-500">
-                        <!-- Instagram Icon -->
-                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor">
-                            <path
-                                d="M12 2.2c3.2 0 3.584.012 4.85.07 1.17.056 1.97.24 2.433.41a4.92 4.92 0 011.78 1.15 4.92 4.92 0 011.15 1.78c.17.463.353 1.263.41 2.433.058 1.266.07 1.65.07 4.85s-.012 3.584-.07 4.85c-.056 1.17-.24 1.97-.41 2.433a4.92 4.92 0 01-1.15 1.78 4.92 4.92 0 01-1.78 1.15c-.463.17-1.263.353-2.433.41-1.266.058-1.65.07-4.85.07s-3.584-.012-4.85-.07c-1.17-.056-1.97-.24-2.433-.41a4.92 4.92 0 01-1.78-1.15 4.92 4.92 0 01-1.15-1.78c-.17-.463-.353-1.263-.41-2.433C2.212 15.584 2.2 15.2 2.2 12s.012-3.584.07-4.85c.056-1.17.24-1.97.41-2.433a4.92 4.92 0 011.15-1.78 4.92 4.92 0 011.78-1.15c.463-.17 1.263-.353 2.433-.41C8.416 2.212 8.8 2.2 12 2.2zm0-2.2C8.736 0 8.332.013 7.052.072 5.777.13 4.712.31 3.832.634a6.92 6.92 0 00-2.5 1.634 6.92 6.92 0 00-1.634 2.5c-.324.88-.504 1.945-.562 3.22C-.013 8.332 0 8.736 0 12c0 3.264.013 3.668.072 4.948.058 1.275.238 2.34.562 3.22a6.92 6.92 0 001.634 2.5 6.92 6.92 0 002.5 1.634c.88.324 1.945.504 3.22.562C8.332 23.987 8.736 24 12 24s3.668-.013 4.948-.072c1.275-.058 2.34-.238 3.22-.562a6.92 6.92 0 002.5-1.634 6.92 6.92 0 001.634-2.5c.324-.88.504-1.945.562-3.22C23.987 15.668 24 15.264 24 12s-.013-3.668-.072-4.948c-.058-1.275-.238-2.34-.562-3.22a6.92 6.92 0 00-1.634-2.5 6.92 6.92 0 00-2.5-1.634c-.88-.324-1.945-.504-3.22-.562C15.668.013 15.264 0 12 0z" />
-                            <path
-                                d="M12 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zm0 10.162a3.999 3.999 0 110-7.998 3.999 3.999 0 010 7.998zM18.406 4.594a1.44 1.44 0 11-2.88 0 1.44 1.44 0 012.88 0z" />
-                        </svg>
-                    </div>
-                    <a href="https://www.instagram.com/farhanif01" target="_blank"
-                        class="font-semibold text-gray-800 hover:underline">
-                        Instagram
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Contact Form -->
-        <form class="bg-white rounded-3xl shadow-xl p-8 space-y-5">
-            <input type="text" placeholder="Your Name"
-                class="w-full border border-gray-300 p-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-pink-400">
-            <input type="email" placeholder="Your Email"
-                class="w-full border border-gray-300 p-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-400">
-            <textarea rows="5" placeholder="Your Message"
-                class="w-full border border-gray-300 p-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-pink-400"></textarea>
-            <button
-                class="w-full bg-gradient-to-r from-pink-500 to-indigo-600 text-white px-6 py-3 rounded-lg font-semibold shadow-lg hover:scale-105 transition transform duration-300">
-                🚀 Send Message
-            </button>
-        </form>
-    </div>
-</section>
+    </section>
 
 
     <!-- Footer -->
@@ -457,7 +486,7 @@
             animation-delay: 0.2s;
         }
     </style>
-
+    <script src="assets/js/script.js"></script>
 </body>
 
 </html>
